@@ -19,6 +19,7 @@ _This list can have new test cases added as I progress during my test case creat
 
 ## Test Case Creation
 It's time to start documenting and adding details to the test cases from the previous step. Below are 3 examples detailed from the Toolshop website:
+
 Test Case C1 - Sorting products
 [![Alt Text](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)
 
