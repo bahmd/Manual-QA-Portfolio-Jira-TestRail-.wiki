@@ -9,7 +9,7 @@ In this case, we have a website for a tool shop e-commerce
 ## Test Scenario creation
 I came up with the scenarios that I would like to have covered for the website
 I have listed all those scenarios in TestRail
-<img width="1330" height="910" alt="test cases" src="https://github.com/user-attachments/assets/0cc5a04d-a2f9-4674-85ff-c389f824cd46" />
+<img src="https://github.com/user-attachments/assets/0cc5a04d-a2f9-4674-85ff-c389f824cd46" />
 
 >Here is the complete list of test scenarios:
 [ToolShop Demo scenarios](https://github.com/user-attachments/files/22648533/toolshop_demo_scenarios.xlsx)
@@ -19,12 +19,12 @@ _This list can have new test cases added as I progress during my test case creat
 ## Test Case Creation
 It's time to start documenting and adding details to the test cases from the previous step. Below are 3 examples detailed from the Toolshop website:
 Test Case C1 - Sorting products
-<img width="1330" height="1369" alt="image" src="https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1" />
+<img src="https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1" />
 
 Test Case C35 - Negative testing of the Sign in form
-<img width="1330" height="1487" alt="image" src="https://github.com/user-attachments/assets/fe38966c-2b81-41dd-8b02-41a3e7f1919f" />
+<img src="https://github.com/user-attachments/assets/fe38966c-2b81-41dd-8b02-41a3e7f1919f" />
 
 Test Case C9 - Sign in with a regular (non-admin) user
-<img width="1342" height="1195" alt="image" src="https://github.com/user-attachments/assets/55d02343-317e-437c-9061-1dece095a0f9" />
+<img src="https://github.com/user-attachments/assets/55d02343-317e-437c-9061-1dece095a0f9" />
 
 
