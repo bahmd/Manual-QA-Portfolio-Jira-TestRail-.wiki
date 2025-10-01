@@ -20,9 +20,9 @@ _This list can have new test cases added as I progress during my test case creat
 ## Test Case Creation
 It's time to start documenting and adding details to the test cases from the previous step.
 Besides creating Sections to make categorization easier, I make use of Labels and Shared Steps when convenient. 
-Creating labels adds another layer of filtering test cases, while shared steps allow me to reuse frequent steps without the need to rewrite them every time I need to. Also, if there's a change in one shared step, I don't need to update all test cases where it is used: I only update the affected step, and the changes are reflected to all test cases. 
+Creating labels adds another layer of filtering test cases, while shared steps allow me to reuse frequent steps without the need to rewrite them every time I need to. Also, if there's a change in one shared step, I don't need to update all test cases where it is used: I only update the affected step, and the changes are reflected to all test cases. [An example of a Shared Step](https://github.com/user-attachments/assets/cf2f4f1d-efd9-44cd-81c8-3d567dc7f419)
 Below are 3 examples detailed from the Toolshop website:
-[An example of a Shared Step](https://github.com/user-attachments/assets/cf2f4f1d-efd9-44cd-81c8-3d567dc7f419)
+
 
 Test Case C1 - Sorting products
 [![Alt Text](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)
