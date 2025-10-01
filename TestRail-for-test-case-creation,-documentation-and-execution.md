@@ -8,11 +8,12 @@ In this case, we have a website for a tool shop e-commerce
 
 ## Test Scenario creation
 I came up with the scenarios that I would like to have covered for the website
-I have listed all those scenarios in TestRail
-[![Alt Text](https://github.com/user-attachments/assets/0cc5a04d-a2f9-4674-85ff-c389f824cd46)](https://github.com/user-attachments/assets/0cc5a04d-a2f9-4674-85ff-c389f824cd46)
+I have listed all those scenarios in TestRail, and divided them in 3 sections (General navigation, Regular users test cases, and Admin users test cases)
+[![Alt Text](https://github.com/user-attachments/assets/22d37266-4f92-43b6-86ae-3f221538c467)](https://github.com/user-attachments/assets/22d37266-4f92-43b6-86ae-3f221538c467)
 
 >Here is the complete list of test scenarios:
-[ToolShop Demo scenarios](https://github.com/user-attachments/files/22648533/toolshop_demo_scenarios.xlsx)
+[ToolshopDemo-TestCases.xlsx](https://github.com/user-attachments/files/22649372/ToolshopDemo-TestCases.xlsx)
+
 
 _This list can have new test cases added as I progress during my test case creation process. I might come up with new scenarios._
 
