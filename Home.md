@@ -76,18 +76,21 @@ _All of this is based on acceptance criteria if it's a new user story, or existi
 **Severity**<br>
 > The severity of an issue is referred to as its impact, including how it affects the application's functionality. <br>
 > Severity can be divided into the following 4 types: <br>
-> * Critical<br>
-> * Major<br>
-> * Minor<br>
-> * Low
+> * **Critical:** An issue that fully prevents the testing of a feature or product <br>
+> * **Major:** Any feature of significant importance that doesn't meet the client's needs and deviates from the expected behavior<br>
+> * **Minor:** When a product or application fails to meet certain criteria or has an unusual behavior, but it does not affect the overall functionality<br>
+> * **Low:** Issues that don't affect the usability of the product, for example: alignment, spelling, fonts, etc.
 
-<br><br>
+
 **Priority**<br>
 > The order in which we address a defect is determined by its priority, and is determined according to the curtomer's needs. The higher the priority, the faster the issue should be addressed.<br>
 > Priority can be divided into the following types:<br>
-> * High<br>
-> * Medium <br>
-> * Low<br>
-<br><br>
+> * **High:** If the impact on the application is significant<br>
+> * **Medium:** If the current version in development must have the fix before the release happens <br>
+> * **Low:** It is an issue that can be addressed after other more urgent issues have been resolved.
+
+
 The graph below explains how the decision between severity and priority is made:<br>
+[![Alt Text](https://github.com/user-attachments/assets/4b6be5fd-1489-4bf2-ba44-104647f5d142)](https://github.com/user-attachments/assets/4b6be5fd-1489-4bf2-ba44-104647f5d142)
+<br>
 [Source](https://spincareer.com/examples-for-high-severity-priority-and-low-severity-priority-defects-in-your-current-project/)
