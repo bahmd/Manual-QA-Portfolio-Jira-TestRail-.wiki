@@ -72,6 +72,9 @@ _All of this is based on acceptance criteria if it's a new user story, or existi
 <br><br>
 ### Cosmetic issue
 
+
+***
+
 #### Reference: Severity X Priority
 **Severity**<br>
 > The severity of an issue is referred to as its impact, including how it affects the application's functionality. <br>
