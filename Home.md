@@ -78,8 +78,8 @@ A complete list of all defects associated to the test case can be seen in the De
 [![Alt Text](https://github.com/user-attachments/assets/76264ad0-07b0-4323-9e3b-5c5aa98e131b)](https://github.com/user-attachments/assets/76264ad0-07b0-4323-9e3b-5c5aa98e131b)
 <br><br>
 The image below shows the defect created in Jira
-[![Alt Text](https://github.com/user-attachments/assets/724eb020-0f62-4275-bf0d-713bf9a10b0e)](https://github.com/user-attachments/assets/724eb020-0f62-4275-bf0d-713bf9a10b0e)
-
+[![Alt Text](https://github.com/user-attachments/assets/f6bd66a9-5b17-4693-b953-dda25a547a56)](https://github.com/user-attachments/assets/f6bd66a9-5b17-4693-b953-dda25a547a56)
+<br><br>
 The detailed screenshots can be found [here](https://github.com/user-attachments/assets/9084cc48-f8c8-4ac1-97a0-96063cedc632), and [here](https://github.com/user-attachments/assets/2a4dbfbc-8410-4b5c-8413-0f2444a08a28). <br>
 The video can be seen [here](https://github.com/user-attachments/assets/53012297-d190-4c2d-9905-4de18f59afb4)
 <br><br>
