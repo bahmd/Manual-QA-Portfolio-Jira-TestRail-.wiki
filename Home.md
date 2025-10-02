@@ -84,7 +84,10 @@ The detailed screenshots can be found [here](https://github.com/user-attachments
 The video can be seen [here](https://github.com/user-attachments/assets/53012297-d190-4c2d-9905-4de18f59afb4)
 <br><br>
 ### Cosmetic issue
-
+[![Alt Text](https://github.com/user-attachments/assets/cab896e2-b267-46de-86a6-cb28c0cb3a38)](https://github.com/user-attachments/assets/cab896e2-b267-46de-86a6-cb28c0cb3a38)
+<br>
+The screenshot for the Expected form can be seen [here](https://github.com/user-attachments/assets/028f264a-a5ee-4d04-826a-13a10b650f2b).<br>
+The screenshot for the Actual form can be seen [here](https://github.com/user-attachments/assets/7c0aa3b7-032b-43c6-aef1-6a23c95e78bd).
 
 ***
 
