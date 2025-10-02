@@ -1,10 +1,12 @@
-Here I am going to demonstrate how I use TestRail and other similar tools for test case creation, documentation, and execution.
+Here, I am going to demonstrate how I use TestRail and other similar tools for test case creation, documentation, and execution, and for bug report.<br>
+I setup a demo account in Jira and in TestRail, linked both, created a sprint for the demo testing project, and will showcase all the processes I use while working 
 
-Demo site used: https://practicesoftwaretesting.com/
+Demo site used: https://practicesoftwaretesting.com/ - Further documentation can be found [here](https://github.com/testsmith-io/practice-software-testing?tab=readme-ov-file)
 
 ## Analysis:
-My initial approach is to study all existing documentation and perform a brief exploratory test to get familiarized with the features and functionalities.
-In this case, we have a website for a tool shop e-commerce
+Considering it's an existing application with no test cases, my initial approach is to study all existing documentation and perform a brief exploratory test to get familiarized with the features and functionalities.<br>
+In this case, we have a website for a tool shop e-commerce<br>
+If it were the analysis of a new user story, I would go through the work item, analyse each acceptance criteria, check whether there are test cases that touch the affected areas or not and work from there. If there are any test cases, I would update them and add new if needed. If there are no test cases, I would just create new ones as needed.
 
 ## Test Scenario creation
 I came up with the scenarios that I would like to have covered for the website
@@ -27,27 +29,45 @@ Below are 3 examples detailed from the Toolshop website:
 
 **Test Case C1 - Sorting products**
 [![Alt Text](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)
-<br /><br />
-**Test Case C35 - Negative testing of the Sign in form (with reference to an existing Jira user story)**
+<br><br>
+The following test cases were created imagining a scenario of a new upcoming work, where a user story was created in Jira, and the work was done taking into account the details in the user story. It is possible to see that those test cases have a Jira item as a reference in TestRail
+**Test Case C35 - Negative testing of the Sign in form**
 [![Alt Text](https://github.com/user-attachments/assets/7c8ffced-bba2-4cf7-baa2-cc1d9b1cf23a)](https://github.com/user-attachments/assets/7c8ffced-bba2-4cf7-baa2-cc1d9b1cf23a)
-<br /><br />
-**Test Case C9 - Sign in with a regular (non-admin) user (with reference to an existing Jira user story)**
+<br><br>
+**Test Case C9 - Sign in with a regular (non-admin) user**
 [![Alt Text](https://github.com/user-attachments/assets/0ae9d89d-884d-4464-b0df-3232e1e3f1b0)](https://github.com/user-attachments/assets/0ae9d89d-884d-4464-b0df-3232e1e3f1b0)
-<br /><br />
-It is possible to see, in Jira, all the related test cases
+<br><br>
+Similarly, it is possible to see, in Jira, all the related test cases are listed under the ticket's information
 [![Alt Text](https://github.com/user-attachments/assets/039c8776-148e-4136-b773-3a89a10400e1)](https://github.com/user-attachments/assets/039c8776-148e-4136-b773-3a89a10400e1)
 
 
 ## Begin Test Run
-I usually work by creating a Test Run for a specific user story (containing only the test cases related to that story) or by creating other purpose test runs aligned with the objectives aimed at. Other examples of test runs are: smoke test, and regression test, where I select test cases regardless of their related user stories, but aligned to the test run objectives. <br />
-Below is an example of the Test Run created for a user story in the ToolShip Demo project. The user story is about the user login page and the sign in functionality.
+I usually work by creating a Test Run for a specific user story (containing only the test cases related to that story) or by creating other purpose test runs aligned with the objectives aimed at. Other examples of test runs are: smoke test, and regression test, where I select test cases regardless of their related user stories, but aligned to the test run objectives. <br>
+Below is an example of the Test Run created for a user story in the ToolShip Demo project. The user story is about the user login page and the sign in functionality. Only the test cases linked to the desired user story are considered.
 [![Alt Text](https://github.com/user-attachments/assets/726914d1-7838-4d44-b2c2-8d8ed82ea29f)](https://github.com/user-attachments/assets/726914d1-7838-4d44-b2c2-8d8ed82ea29f)
 
 ### Running a Test Case
-asd
+I go through each step, adding all relevant information and evidence.
+[![Alt Text](https://github.com/user-attachments/assets/d73b8639-af73-4bfb-bb1a-834923c997c0)](https://github.com/user-attachments/assets/d73b8639-af73-4bfb-bb1a-834923c997c0)
+
 
 ### Finding a Defect
-asd 
+If, while executing the test cases, I notice any unexpected behavior or a mismatch in the design, I take the following actions:<br>
+* **If it's a functional issue**
+1. I try to reproduce it again to get a first understanding of the issue
+2. I take note of as much information as possible that could interfere with the issue happening (browser, browser version, OS, user credentials, user permissions, connection type, device, etc)
+3. I try to reproduce the same issue with different variables (another user, other browser, other device type, etc.)
+4. I try to reproduce it in Production to determine if it's a new or an existing issue
+5. I collect logs, screenshots, and, when possible, record videos of the issue happening to add to the bug report<br>
+_All of this is based on acceptance criteria if it's a new user story, or existing product documentation_
+<br><br>
+* **If it's a cosmetic issue**
+1. I access product design documentation (usually Figma) to compare my findings
+2. I take a screenshot of the screen
+3. I make annotations on my screenshot with the comparisons (expected x actual)
 
 ## Bug Report
-asd
+**Functional issue**
+
+<br><br>
+**Cosmetic issue**
