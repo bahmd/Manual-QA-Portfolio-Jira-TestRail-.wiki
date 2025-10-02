@@ -67,7 +67,27 @@ _All of this is based on acceptance criteria if it's a new user story, or existi
 3. I make annotations on my screenshot with the comparisons (expected x actual)
 
 ## Bug Report
-**Functional issue**
+### Functional issue
 
 <br><br>
-**Cosmetic issue**
+### Cosmetic issue
+
+#### Reference: Severity X Priority
+**Severity**<br>
+> The severity of an issue is referred to as its impact, including how it affects the application's functionality. <br>
+> Severity can be divided into the following 4 types: <br>
+> * Critical<br>
+> * Major<br>
+> * Minor<br>
+> * Low
+
+<br><br>
+**Priority**<br>
+> The order in which we address a defect is determined by its priority, and is determined according to the curtomer's needs. The higher the priority, the faster the issue should be addressed.<br>
+> Priority can be divided into the following types:<br>
+> * High<br>
+> * Medium <br>
+> * Low<br>
+<br><br>
+The graph below explains how the decision between severity and priority is made:<br>
+[Source](https://spincareer.com/examples-for-high-severity-priority-and-low-severity-priority-defects-in-your-current-project/)
