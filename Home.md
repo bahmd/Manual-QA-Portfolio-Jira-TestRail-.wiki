@@ -25,13 +25,29 @@ Creating labels adds another layer of filtering test cases, while shared steps a
 Below are 3 examples detailed from the Toolshop website:
 
 
-Test Case C1 - Sorting products
+**Test Case C1 - Sorting products**
 [![Alt Text](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)
+<br /><br />
+**Test Case C35 - Negative testing of the Sign in form (with reference to an existing Jira user story)**
+[![Alt Text](https://github.com/user-attachments/assets/7c8ffced-bba2-4cf7-baa2-cc1d9b1cf23a)](https://github.com/user-attachments/assets/7c8ffced-bba2-4cf7-baa2-cc1d9b1cf23a)
+<br /><br />
+**Test Case C9 - Sign in with a regular (non-admin) user (with reference to an existing Jira user story)**
+[![Alt Text](https://github.com/user-attachments/assets/0ae9d89d-884d-4464-b0df-3232e1e3f1b0)](https://github.com/user-attachments/assets/0ae9d89d-884d-4464-b0df-3232e1e3f1b0)
+<br /><br />
+It is possible to see, in Jira, all the related test cases
+[![Alt Text](https://github.com/user-attachments/assets/039c8776-148e-4136-b773-3a89a10400e1)](https://github.com/user-attachments/assets/039c8776-148e-4136-b773-3a89a10400e1)
 
-Test Case C35 - Negative testing of the Sign in form
-[![Alt Text](https://github.com/user-attachments/assets/fe38966c-2b81-41dd-8b02-41a3e7f1919f)](https://github.com/user-attachments/assets/fe38966c-2b81-41dd-8b02-41a3e7f1919f)
 
-Test Case C9 - Sign in with a regular (non-admin) user
-[![Alt Text](https://github.com/user-attachments/assets/55d02343-317e-437c-9061-1dece095a0f9)](https://github.com/user-attachments/assets/55d02343-317e-437c-9061-1dece095a0f9)
+## Begin Test Run
+I usually work by creating a Test Run for a specific user story (containing only the test cases related to that story) or by creating other purpose test runs aligned with the objectives aimed at. Other examples of test runs are: smoke test, and regression test, where I select test cases regardless of their related user stories, but aligned to the test run objectives. <br />
+Below is an example of the Test Run created for a user story in the ToolShip Demo project. The user story is about the user login page and the sign in functionality.
+[![Alt Text](https://github.com/user-attachments/assets/726914d1-7838-4d44-b2c2-8d8ed82ea29f)](https://github.com/user-attachments/assets/726914d1-7838-4d44-b2c2-8d8ed82ea29f)
 
+### Running a Test Case
+asd
 
+### Finding a Defect
+asd 
+
+## Bug Report
+asd
