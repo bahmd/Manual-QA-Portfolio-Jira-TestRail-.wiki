@@ -22,15 +22,17 @@ _This list can have new test cases added as I progress during my test case creat
 ## Test Case Creation
 It's time to start documenting and adding details to the test cases from the previous step.
 Besides creating Sections to make categorization easier, I make use of Labels and Shared Steps when convenient. 
-Creating labels adds another layer of filtering test cases, while shared steps allow me to reuse frequent steps without the need to rewrite them every time I need to. Also, if there's a change in one shared step, I don't need to update all test cases where it is used: I only update the affected step, and the changes are reflected to all test cases. [An example of a Shared Step](https://github.com/user-attachments/assets/cf2f4f1d-efd9-44cd-81c8-3d567dc7f419)
+Creating labels adds another layer of filtering test cases, while shared steps allow me to reuse frequent steps without the need to rewrite them every time I need to. Also, if there's a change in one shared step, I don't need to update all test cases where it is used: I only update the affected step, and the changes are reflected to all test cases. <br>
+[Here is an example of a Shared Step](https://github.com/user-attachments/assets/cf2f4f1d-efd9-44cd-81c8-3d567dc7f419)
 
-Below are 3 examples detailed from the Toolshop website:
+Below are 3 examples I detailed from the Toolshop website:
 
 
+This first test case I created in a scenario of coming up with regression test cases (when there isn't a related user story under development and the work already exists in the application but has never been documented in a test case)
 **Test Case C1 - Sorting products**
 [![Alt Text](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)](https://github.com/user-attachments/assets/0bec8e12-2307-4e99-9886-4d4dfb0a00f1)
 <br><br>
-The following test cases were created imagining a scenario of a new upcoming work, where a user story was created in Jira, and the work was done taking into account the details in the user story. It is possible to see that those test cases have a Jira item as a reference in TestRail
+The following two test cases were created imagining a scenario of a new upcoming work, where a user story was created in Jira, and the work was done taking into account the details in the user story. It is possible to see that those test cases have a Jira item as a reference in TestRail
 **Test Case C35 - Negative testing of the Sign in form**
 [![Alt Text](https://github.com/user-attachments/assets/7c8ffced-bba2-4cf7-baa2-cc1d9b1cf23a)](https://github.com/user-attachments/assets/7c8ffced-bba2-4cf7-baa2-cc1d9b1cf23a)
 <br><br>
@@ -67,8 +69,19 @@ _All of this is based on acceptance criteria if it's a new user story, or existi
 3. I make annotations on my screenshot with the comparisons (expected x actual)
 
 ## Bug Report
+For creating the bugs, I will use another version of the application, which has defects added to it. This version of the demo site can be accessed [here](https://with-bugs.practicesoftwaretesting.com/)<br>
 ### Functional issue
+The following test case failed with a defect on the marked step. Hence, I created a defect in Jira and linked it to the test case run
+[![Alt Text](https://github.com/user-attachments/assets/f02cdf0f-d463-404d-a6ad-e4751f0c469e)](https://github.com/user-attachments/assets/f02cdf0f-d463-404d-a6ad-e4751f0c469e)
 
+A complete list of all defects associated to the test case can be seen in the Defects tab
+[![Alt Text](https://github.com/user-attachments/assets/76264ad0-07b0-4323-9e3b-5c5aa98e131b)](https://github.com/user-attachments/assets/76264ad0-07b0-4323-9e3b-5c5aa98e131b)
+<br><br>
+The image below shows the defect created in Jira
+[![Alt Text](https://github.com/user-attachments/assets/724eb020-0f62-4275-bf0d-713bf9a10b0e)](https://github.com/user-attachments/assets/724eb020-0f62-4275-bf0d-713bf9a10b0e)
+
+The detailed screenshots can be found [here](https://github.com/user-attachments/assets/9084cc48-f8c8-4ac1-97a0-96063cedc632), and [here](https://github.com/user-attachments/assets/2a4dbfbc-8410-4b5c-8413-0f2444a08a28). <br>
+The video can be seen [here](https://github.com/user-attachments/assets/53012297-d190-4c2d-9905-4de18f59afb4)
 <br><br>
 ### Cosmetic issue
 
