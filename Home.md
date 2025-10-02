@@ -91,7 +91,7 @@ The screenshot for the Actual form can be seen [here](https://github.com/user-at
 
 ***
 
-#### Reference: Severity X Priority
+### Reference: Severity X Priority
 **Severity**<br>
 > The severity of an issue is referred to as its impact, including how it affects the application's functionality. <br>
 > Severity can be divided into the following 4 types: <br>
