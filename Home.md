@@ -110,6 +110,6 @@ The screenshot for the Actual form can be seen [here](https://github.com/user-at
 
 
 The graph below explains how the decision between severity and priority is made:<br>
-[![Alt Text](https://github.com/user-attachments/assets/4b6be5fd-1489-4bf2-ba44-104647f5d142)](https://github.com/user-attachments/assets/4b6be5fd-1489-4bf2-ba44-104647f5d142)
+[![Alt Text](https://github.com/user-attachments/assets/a0dd410f-8408-45a8-afa7-2f3be8ad917e)](https://github.com/user-attachments/assets/a0dd410f-8408-45a8-afa7-2f3be8ad917e)
 <br>
 [Source](https://spincareer.com/examples-for-high-severity-priority-and-low-severity-priority-defects-in-your-current-project/)
