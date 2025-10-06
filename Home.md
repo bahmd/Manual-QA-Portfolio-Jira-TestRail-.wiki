@@ -5,6 +5,6 @@ I divided the process in sections, and they can be seen below:
 
 * [Analysis](https://github.com/bahmd/Testing-documentation-JIRA/wiki/Analysis)
 * [Test Run](https://github.com/bahmd/Testing-documentation-JIRA/wiki/Test-Run)
-* Defects
+* [Defects[(https://github.com/bahmd/Testing-documentation-JIRA/wiki/Defects)
 
 Demo site used: https://practicesoftwaretesting.com/ - Further documentation can be found [here](https://github.com/testsmith-io/practice-software-testing?tab=readme-ov-file)
