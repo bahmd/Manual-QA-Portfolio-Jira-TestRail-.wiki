@@ -34,6 +34,13 @@ The video can be seen [here](https://github.com/user-attachments/assets/53012297
 The screenshot for the Expected form can be seen [here](https://github.com/user-attachments/assets/028f264a-a5ee-4d04-826a-13a10b650f2b).<br>
 The screenshot for the Actual form can be seen [here](https://github.com/user-attachments/assets/7c0aa3b7-032b-43c6-aef1-6a23c95e78bd).
 
+
+***
+
+The image below represents a common life cycle of a bug
+
+[![Alt Text](https://github.com/user-attachments/assets/e4a9091e-e194-4d6c-b77d-13d98a0cb491)](https://github.com/user-attachments/assets/e4a9091e-e194-4d6c-b77d-13d98a0cb491)
+
 ***
 
 ## Reference: Severity X Priority
