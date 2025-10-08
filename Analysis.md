@@ -2,7 +2,7 @@ In this section, I will demonstrate the process for analysis and test case creat
 
 Demo site used: https://practicesoftwaretesting.com/ - Further documentation can be found [here](https://github.com/testsmith-io/practice-software-testing?tab=readme-ov-file)
 <br><br>
-Considering it's an existing application with no test cases, my initial approach is to study all existing documentation and perform a brief exploratory test to get familiarized with the features and functionalities.<br>
+Considering it's an existing application with no test cases, my initial approach is to study all existing documentation (when available) and perform a brief exploratory test to get familiarized with the features and functionalities. If there is no documentation available, I first do some exploratory testing and then reach out to product owners to get a better understangind of specific product rules.<br>
 In this case, we have a website for a tool shop e-commerce<br>
 If it were the analysis of a new user story, I would go through the work item, analyse each acceptance criteria, check whether there are test cases that touch the affected areas or not and work from there. If there are any test cases, I would update them and add new if needed. If there are no test cases, I would just create new ones as needed.
 
