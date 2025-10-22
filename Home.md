@@ -3,8 +3,8 @@ I setup a demo account in Jira and in TestRail, linked both, created a sprint fo
 
 I divided the process in sections, and they can be seen below:
 
-* [Analysis](https://github.com/bahmd/Testing-documentation-JIRA/wiki/Analysis)
-* [Test Run](https://github.com/bahmd/Testing-documentation-JIRA/wiki/Test-Run)
-* [Defects](https://github.com/bahmd/Testing-documentation-JIRA/wiki/Defects)
+* [Analysis](https://github.com/bahmd/Manual-QA-Portfolio-Jira-TestRail-/wiki/01.-Analysis)
+* [Test Run](https://github.com/bahmd/Manual-QA-Portfolio-Jira-TestRail-/wiki/02.-Test-Run)
+* [Defects](https://github.com/bahmd/Manual-QA-Portfolio-Jira-TestRail-/wiki/03.-Defects)
 
 Demo site used: https://practicesoftwaretesting.com/ - Further documentation can be found [here](https://github.com/testsmith-io/practice-software-testing?tab=readme-ov-file)
